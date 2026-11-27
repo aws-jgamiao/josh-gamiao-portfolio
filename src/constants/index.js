@@ -9,6 +9,7 @@ import {
   minitwitter,
   clientportal,
   agencyhub,
+  iponverse,
 } from "../assets";
 
 export const YEARS_EXPERIENCE = 4;
@@ -89,6 +90,14 @@ export const featuredProjects = [
 ];
 
 export const projects = [
+  {
+    name: "Iponverse",
+    description:
+      "Launch page for a gamified savings tracker for Filipinos: daily ipon streaks, folklore creatures and limited collectible cards. Waitlist runs on Supabase.",
+    tags: ["Expo", "React Native", "Supabase"],
+    image: iponverse,
+    link: "https://iponverse.vercel.app/",
+  },
   {
     name: "Finance Tracker",
     description:

@@ -9,6 +9,7 @@ import financetracker from "./financetracker.png";
 import minitwitter from "./minitwitter.png";
 import clientportal from "./clientportal.png";
 import agencyhub from "./agencyhub.png";
+import iponverse from "./iponverse.png";
 
 export {
   aws,
@@ -21,4 +22,5 @@ export {
   minitwitter,
   clientportal,
   agencyhub,
+  iponverse,
 };
