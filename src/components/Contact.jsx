@@ -52,7 +52,7 @@ const Contact = () => {
                   {s.label} ↗
                 </a>
               ))}
-              <a href={RESUME_URL} download='Joshua_Gamiao_Resume.pdf' className='btn-ghost'>
+              <a href={RESUME_URL} download='Joshua_Gamiao_Full_Stack_AI_Automation_Resume.pdf' className='btn-ghost'>
                 Resume ↓
               </a>
             </div>

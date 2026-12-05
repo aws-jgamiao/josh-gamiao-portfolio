@@ -54,7 +54,7 @@ const Hero = () => (
           Try the live demos
           <span aria-hidden>→</span>
         </a>
-        <a href={RESUME_URL} download='Joshua_Gamiao_Resume.pdf' className='btn-ghost'>
+        <a href={RESUME_URL} download='Joshua_Gamiao_Full_Stack_AI_Automation_Resume.pdf' className='btn-ghost'>
           Download resume
         </a>
       </motion.div>

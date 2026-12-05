@@ -14,7 +14,7 @@ import {
 
 export const YEARS_EXPERIENCE = 4;
 
-export const RESUME_URL = `${import.meta.env.BASE_URL}Joshua%20Gamiao%20-%20Resume.pdf`;
+export const RESUME_URL = `${import.meta.env.BASE_URL}Joshua_Gamiao_Full_Stack_AI_Automation_Resume.pdf`;
 
 export const navLinks = [
   { id: "projects", title: "Projects" },
@@ -134,40 +134,40 @@ export const experiences = [
     date: "Aug 2025 – Present",
     location: "Remote · Australia",
     points: [
-      "Building and maintaining features across FlowLogic's software platform as part of the core engineering team.",
-      "Working on mobile and TypeScript API tooling that connects to the FlowLogic platform.",
-      "Collaborating with an Australian-based product and engineering team.",
+      "Build and maintain workforce management features, mobile functionality and TypeScript APIs.",
+      "Contribute to scheduling, notifications, automated testing and production app delivery.",
+      "Contributor to FlowLogic Workforce, a published iOS and Android app.",
     ],
-    stack: ["TypeScript", "React", "Node.js"],
+    stack: ["TypeScript", "React Native", "Expo", "Node.js"],
   },
   {
-    title: "Front-end Developer",
+    title: "Front-end Developer (Part-time)",
     company: "Narnoo",
     icon: narnoo,
     date: "April 2024 – Present",
     location: "Remote · Australia",
     points: [
-      "Built and maintained an e-commerce web application using Nuxt.js and Node.js.",
+      "Develop and maintain an e-commerce and booking application using Nuxt.js and Node.js.",
       "Collaborated with an Australian-based developer to refine and improve the application.",
       "Focused on responsive design and cross-browser compatibility.",
     ],
     stack: ["Nuxt.js", "Node.js"],
   },
   {
-    title: "Software Developer",
+    title: "Software Developer (Part-time)",
     company: "Rikai Pty Ltd",
     icon: rikai,
     date: "June 2024 – Dec 2025",
     location: "Remote · Australia",
     points: [
-      "Developed and maintained a web application using Vue.js and GraphQL.",
+      "Developed and maintained financial software using Vue.js and GraphQL.",
       "Partnered with an Australian-based software developer in regular reviews to keep quality high.",
       "Implemented responsive design and a seamless experience across browsers.",
     ],
     stack: ["Vue.js", "GraphQL"],
   },
   {
-    title: "Full Stack Web Developer",
+    title: "Full Stack Web Developer (Part-time)",
     company: "Exodo",
     icon: exodo,
     date: "May 2025 – Nov 2025",
@@ -186,12 +186,11 @@ export const experiences = [
     date: "Nov 2022 – Nov 2024",
     location: "Philippines · Japanese clients",
     points: [
-      "Designed, developed and maintained web applications using React.js and Node.js.",
+      "Contributed to the migration of a property-management system with 500+ screens and 800+ APIs to React, TypeScript and Express.",
+      "Implemented specifications, automated tests and code reviews with Japanese teams.",
       "Worked with cross-functional teams, including Japanese developers and QA engineers.",
-      "Ensured responsive design and seamless cross-browser compatibility.",
-      "Conducted code reviews to improve code quality and performance.",
     ],
-    stack: ["React", "Node.js"],
+    stack: ["React", "TypeScript", "Express"],
   },
 ];
 
@@ -200,6 +199,7 @@ export const stack = [
     group: "AI & automation",
     highlight: true,
     items: [
+      "GoHighLevel (GHL)",
       "Claude",
       "Claude Code",
       "Cursor",
@@ -216,17 +216,24 @@ export const stack = [
   },
   {
     group: "Frontend",
-    items: ["React", "Next.js", "Vue.js", "Nuxt.js", "TypeScript", "JavaScript", "Tailwind CSS", "Redux Toolkit", "Three.js"],
+    items: ["React", "Next.js", "Vue.js", "Nuxt.js", "React Native", "Expo", "TypeScript", "JavaScript", "Tailwind CSS", "Redux Toolkit"],
   },
   {
     group: "Backend & data",
-    items: ["Node.js", "Supabase", "PostgreSQL", "Row-level security", "GraphQL", "REST APIs", "MongoDB", "Zod"],
+    items: ["Node.js", "Express.js", "Supabase", "PostgreSQL", "Row-level security", "GraphQL", "REST APIs", "MongoDB", "Zod"],
   },
   {
     group: "Testing & delivery",
-    items: ["Vitest", "Playwright", "pgTAP", "axe", "GitHub Actions", "Docker", "Vercel", "Git", "Figma"],
+    items: ["Vitest", "Jest", "Playwright", "pgTAP", "axe", "Postman", "GitHub Actions", "Docker", "Vercel", "Git"],
   },
 ];
+
+// GoHighLevel spotlight, shown above the stack.
+export const ghl = {
+  title: "GoHighLevel (GHL) & CRM automation",
+  body: "I set up GoHighLevel CRMs and workflows, then connect them to n8n, AI tools and custom APIs, so leads, follow-ups and pipelines keep moving without manual work.",
+  points: ["Workflows & triggers", "Pipelines & CRM setup", "n8n & API integrations", "AI-powered follow-ups"],
+};
 
 export const services = [
   {

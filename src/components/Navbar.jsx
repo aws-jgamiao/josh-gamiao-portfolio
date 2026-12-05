@@ -47,7 +47,7 @@ const Navbar = () => {
             </li>
           ))}
           <li>
-            <a href={RESUME_URL} download='Joshua_Gamiao_Resume.pdf' className='btn-ghost !py-2'>
+            <a href={RESUME_URL} download='Joshua_Gamiao_Full_Stack_AI_Automation_Resume.pdf' className='btn-ghost !py-2'>
               Resume
             </a>
           </li>
@@ -90,7 +90,7 @@ const Navbar = () => {
               </li>
             ))}
             <li className='mt-2'>
-              <a href={RESUME_URL} download='Joshua_Gamiao_Resume.pdf' className='btn-primary w-full'>
+              <a href={RESUME_URL} download='Joshua_Gamiao_Full_Stack_AI_Automation_Resume.pdf' className='btn-primary w-full'>
                 Download resume
               </a>
             </li>

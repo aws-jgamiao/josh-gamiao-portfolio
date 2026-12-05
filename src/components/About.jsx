@@ -1,5 +1,5 @@
 import Section, { Reveal } from "./Section";
-import { aiJourney, services, stack, YEARS_EXPERIENCE } from "../constants";
+import { aiJourney, ghl, services, stack, YEARS_EXPERIENCE } from "../constants";
 
 const About = () => (
   <Section id='stack' eyebrow='What I do' title='From database rules to the last pixel.'>
@@ -45,6 +45,30 @@ const About = () => (
       </Reveal>
 
       <div className='flex flex-col gap-8'>
+        <Reveal className='relative overflow-hidden rounded-3xl border border-accent/40 bg-ink-900 p-6 sm:p-8'>
+          <div
+            className='hero-glow pointer-events-none absolute -right-24 -top-24 h-[320px] w-[320px]'
+            aria-hidden
+          />
+          <div className='relative'>
+            <span className='rounded-full bg-accent px-3 py-1 font-mono text-[11px] font-medium uppercase tracking-wider text-accent-ink'>
+              Spotlight
+            </span>
+            <h3 className='mt-5 font-display text-[24px] font-bold leading-tight tracking-tight sm:text-[28px]'>
+              {ghl.title}
+            </h3>
+            <p className='mt-3 text-[15px] leading-relaxed text-fog-300'>{ghl.body}</p>
+            <ul className='mt-5 grid gap-2 xs:grid-cols-2'>
+              {ghl.points.map((p) => (
+                <li key={p} className='flex items-center gap-2 text-[14px] text-fog-100'>
+                  <span className='text-accent' aria-hidden>✓</span>
+                  {p}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
+
         {stack.map((group, i) => (
           <Reveal key={group.group} delay={i * 0.08}>
             <p className='eyebrow mb-4'>{group.group}</p>
