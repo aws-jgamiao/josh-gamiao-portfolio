@@ -11,6 +11,7 @@ import {
   agencyhub,
   iponverse,
   swipetodecide,
+  bawalsikat,
 } from "../assets";
 
 export const YEARS_EXPERIENCE = 4;
@@ -91,6 +92,14 @@ export const featuredProjects = [
 ];
 
 export const projects = [
+  {
+    name: "Bawal Sikat!",
+    description:
+      "Filipino party trivia where only answers nobody else gave score, played in private online rooms or on one phone. Game rules run in Supabase Postgres functions, synced over Realtime.",
+    tags: ["Next.js", "Supabase", "Realtime"],
+    image: bawalsikat,
+    link: "https://bawal-sikat.vercel.app/",
+  },
   {
     name: "Swipe to Decide",
     description:

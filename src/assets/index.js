@@ -11,6 +11,7 @@ import clientportal from "./clientportal.png";
 import agencyhub from "./agencyhub.png";
 import iponverse from "./iponverse.png";
 import swipetodecide from "./swipetodecide.png";
+import bawalsikat from "./bawalsikat.png";
 
 export {
   aws,
@@ -25,4 +26,5 @@ export {
   agencyhub,
   iponverse,
   swipetodecide,
+  bawalsikat,
 };
