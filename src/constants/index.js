@@ -10,6 +10,7 @@ import {
   clientportal,
   agencyhub,
   iponverse,
+  swipetodecide,
 } from "../assets";
 
 export const YEARS_EXPERIENCE = 4;
@@ -90,6 +91,14 @@ export const featuredProjects = [
 ];
 
 export const projects = [
+  {
+    name: "Swipe to Decide",
+    description:
+      "Group decision app for lunch spots, movie nights or weekend plans: everyone swipes, and the first option the whole group likes wins. Live rooms sync phones over Supabase Realtime.",
+    tags: ["Expo", "React Native", "Supabase"],
+    image: swipetodecide,
+    link: "https://aws-jgamiao.github.io/swipe-to-decide/",
+  },
   {
     name: "Iponverse",
     description:
