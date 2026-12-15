@@ -40,7 +40,7 @@ const FeaturedProject = ({ project, flip }) => (
   <Reveal className='group card grid grid-cols-1 items-center gap-10 p-5 sm:p-8 lg:grid-cols-2 lg:gap-14 lg:p-12'>
     <div className={`min-w-0 ${flip ? "lg:order-2" : ""}`}>
       <a href={project.live} target='_blank' rel='noreferrer' aria-label={`Open ${project.name} live demo`}>
-        <BrowserFrame src={project.image} alt={`${project.name} dashboard`} url={project.live} />
+        <BrowserFrame src={project.image} alt={`${project.name} screenshot`} url={project.live} />
       </a>
     </div>
 
@@ -49,7 +49,7 @@ const FeaturedProject = ({ project, flip }) => (
         <span className='font-mono text-[13px] text-accent'>{project.index}</span>
         <span className='h-px flex-1 bg-ink-700' />
         <span className='rounded-full bg-accent-soft px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-accent'>
-          Demo accounts included
+          {project.badge ?? "Demo accounts included"}
         </span>
       </div>
 
@@ -123,7 +123,7 @@ const Projects = () => (
     id='projects'
     eyebrow='Selected work'
     title={<>Built to be tested, not just described.</>}
-    intro="Two new full-stack applications built on Next.js and Supabase to show how I approach real product work. Both have one-click demo accounts, so you can explore them without setting anything up. Source code and documentation are on GitHub. These are portfolio projects, separate from my client work."
+    intro="Three projects that show how I approach real product work: an automation pipeline you can run right in your browser, and two full-stack Next.js and Supabase apps with one-click demo accounts. Source code and documentation are on GitHub. These are portfolio projects, separate from my client work."
   >
     <div className='flex flex-col gap-8'>
       {featuredProjects.map((p, i) => (

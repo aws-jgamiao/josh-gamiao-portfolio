@@ -55,8 +55,27 @@ export const aiJourney = [
 // New portfolio applications built on Next.js + Supabase.
 export const featuredProjects = [
   {
-    id: "client-portal",
+    id: "lead-autopilot",
     index: "01",
+    badge: "No sign-up needed",
+    name: "Lead Inbox Autopilot",
+    tagline: "Contact-form leads triaged, answered and summarised automatically",
+    description:
+      "Send a contact-form message and watch five automations handle it: the lead is saved, labelled, given a draft reply and posted to the team, then rolled into a daily summary. It runs right in your browser, with no account needed.",
+    highlights: [
+      "Five-step pipeline (validate, save, label, draft, notify), each step a small tested function",
+      "AI triage through any OpenAI-compatible API, with keyword rules as an automatic fallback",
+      "Daily summary sent by a scheduled GitHub Actions cron job, optionally to Slack or Discord",
+      "CI runs type checks, lint and 16 Vitest tests before every deploy to GitHub Pages",
+    ],
+    tags: ["React 19", "TypeScript", "Vite", "Tailwind", "Vitest", "GitHub Actions", "LLM API"],
+    image: leadinboxautopilot,
+    live: "https://aws-jgamiao.github.io/lead-inbox-autopilot/",
+    github: "https://github.com/aws-jgamiao/lead-inbox-autopilot",
+  },
+  {
+    id: "client-portal",
+    index: "02",
     name: "Client Portal Mini",
     tagline: "Multi-tenant client portal for a digital agency",
     description:
@@ -74,7 +93,7 @@ export const featuredProjects = [
   },
   {
     id: "ops-hub",
-    index: "02",
+    index: "03",
     name: "Agency Operations Hub",
     tagline: "Internal dashboard an agency team uses to run the week",
     description:
@@ -93,14 +112,6 @@ export const featuredProjects = [
 ];
 
 export const projects = [
-  {
-    name: "Lead Inbox Autopilot",
-    description:
-      "Contact-form leads get saved, labelled, answered and sent to the team automatically, plus a daily summary. AI triage falls back to keyword rules, and a GitHub Actions cron job runs the digest.",
-    tags: ["React", "TypeScript", "GitHub Actions"],
-    image: leadinboxautopilot,
-    link: "https://aws-jgamiao.github.io/lead-inbox-autopilot/",
-  },
   {
     name: "Bawal Sikat!",
     description:
