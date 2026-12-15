@@ -12,6 +12,7 @@ import {
   iponverse,
   swipetodecide,
   bawalsikat,
+  leadinboxautopilot,
 } from "../assets";
 
 export const YEARS_EXPERIENCE = 4;
@@ -92,6 +93,14 @@ export const featuredProjects = [
 ];
 
 export const projects = [
+  {
+    name: "Lead Inbox Autopilot",
+    description:
+      "Contact-form leads get saved, labelled, answered and sent to the team automatically, plus a daily summary. AI triage falls back to keyword rules, and a GitHub Actions cron job runs the digest.",
+    tags: ["React", "TypeScript", "GitHub Actions"],
+    image: leadinboxautopilot,
+    link: "https://aws-jgamiao.github.io/lead-inbox-autopilot/",
+  },
   {
     name: "Bawal Sikat!",
     description:

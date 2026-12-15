@@ -12,6 +12,7 @@ import agencyhub from "./agencyhub.png";
 import iponverse from "./iponverse.png";
 import swipetodecide from "./swipetodecide.png";
 import bawalsikat from "./bawalsikat.png";
+import leadinboxautopilot from "./leadinboxautopilot.png";
 
 export {
   aws,
@@ -27,4 +28,5 @@ export {
   iponverse,
   swipetodecide,
   bawalsikat,
+  leadinboxautopilot,
 };
